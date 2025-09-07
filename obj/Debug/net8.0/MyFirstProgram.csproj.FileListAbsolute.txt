@@ -1,0 +1,14 @@
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.AssemblyInfoInputs.cache
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.AssemblyInfo.cs
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.csproj.CoreCompileInputs.cache
+C:\Users\vlind\source\repos\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.exe
+C:\Users\vlind\source\repos\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.deps.json
+C:\Users\vlind\source\repos\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.runtimeconfig.json
+C:\Users\vlind\source\repos\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.dll
+C:\Users\vlind\source\repos\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.pdb
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.dll
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\refint\MyFirstProgram.dll
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.pdb
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.genruntimeconfig.cache
+C:\Users\vlind\source\repos\MyFirstProgram\obj\Debug\net8.0\ref\MyFirstProgram.dll
